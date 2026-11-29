@@ -15,8 +15,8 @@ SITE = {
     "rep_en": "Gyuhan Lee",
     "biz_no": "270-24-02767",
     "mail_order_no": "",  # 통신판매업 신고번호는 영업 연락 때문에 사이트에 안 싣는다(10-21 사장님 결정, 주소도)
-    "privacy_effective": "2026년 12월 2일",
-    "privacy_effective_en": "December 2, 2026",
+    "privacy_effective": "2026년 12월 9일",
+    "privacy_effective_en": "December 9, 2026",
 }
 
 CSS = """
@@ -144,16 +144,17 @@ PRIV_KO = f"""
 <p class="lead">{SITE['name_ko']}(이하 "스튜디오")는 「개인정보 보호법」 제30조에 따라 이용자의 개인정보를 보호하고 관련 고충을 신속하게 처리하기 위해 다음과 같이 개인정보처리방침을 공개합니다. 시행일: {SITE['privacy_effective']}</p>
 
 <h2>1. 요약</h2>
-<p>스튜디오는 게임 안에서 회원가입·로그인을 받지 않으며 이름, 연락처 같은 개인정보를 직접 수집하지 않습니다. 게임 설정과 진행 기록은 이용자의 기기(웹 게임은 브라우저 저장소)에만 저장되고 스튜디오로 전송되지 않습니다. 예외는 아래 두 가지입니다.</p>
+<p>스튜디오는 게임 안에서 회원가입·로그인을 받지 않으며 이름, 연락처 같은 개인정보를 직접 수집하지 않습니다. 게임 설정과 진행 기록은 이용자의 기기(웹 게임은 브라우저 저장소)에만 저장되고 스튜디오로 전송되지 않습니다. 예외는 아래 세 가지입니다.</p>
 <ul><li>광고가 들어간 모바일 게임·앱(쉬운 맞고, 꿀사이즈): 광고 제공을 Google에 맡기며, Google이 광고 ID 등을 처리합니다(4항).</li>
-<li>이용자가 이메일로 문의한 경우: 답변에 필요한 범위에서 이메일 주소와 문의 내용을 처리합니다(3항).</li></ul>
+<li>이용자가 이메일로 문의한 경우: 답변에 필요한 범위에서 이메일 주소와 문의 내용을 처리합니다(3항).</li>
+<li>Seconds Out에서 [경기 기록 보내기]를 켠 경우: 경기마다 조작 습관 숫자를 이름 없이 받습니다(5항). 처음에는 꺼져 있습니다.</li></ul>
 
 <h2>2. 게임·앱별 처리 현황</h2>
 <div class="tbl"><table>
 <tr><th>게임·앱</th><th>스튜디오가 받는 정보</th><th>기기에 저장되는 정보</th><th>외부 서비스</th></tr>
 <tr><td>라면 식는다 (Android)</td><td>없음</td><td>설정, 기록, 구매 여부(본편)</td><td>배포 스토어(원스토어, Google Play)의 인앱 결제</td></tr>
 <tr><td>한 칼 (Android)</td><td>없음</td><td>설정, 기록, 마지막 판 다시 보기, 구매 여부(본편)</td><td>배포 스토어(원스토어)의 인앱 결제</td></tr>
-<tr><td>Seconds Out (PC)</td><td>없음</td><td>설정, 커리어 진행, 기록</td><td>Steam (클라우드 저장·도전 과제를 쓰는 경우 Valve가 처리)</td></tr>
+<tr><td>Seconds Out (PC)</td><td>[경기 기록 보내기]를 켠 경우에만 경기 조작 습관 숫자(5항)</td><td>설정, 커리어 진행, 기록</td><td>Steam (클라우드 저장·도전 과제를 쓰는 경우 Valve가 처리), Cloudflare (경기 기록 보관, 켠 경우)</td></tr>
 <tr><td>쉬운 맞고 (Android)</td><td>없음</td><td>설정, 프로필(레벨·기록), 구매 여부(광고 제거)</td><td>Google AdMob (광고), 배포 스토어(Google Play, 원스토어)</td></tr>
 <tr><td>꿀사이즈 HoneySize (Android)</td><td>없음</td><td>설정, 최근 작업 목록(결과 파일 위치·적용한 옵션), 저장한 제출 조건, 누적 사용 횟수</td><td>Google AdMob (광고), 배포 스토어(Google Play)</td></tr>
 </table></div>
@@ -175,23 +176,36 @@ PRIV_KO = f"""
 </table></div>
 <p>처음 실행할 때 광고 개인정보 동의 창이 나오며, 맞춤형 광고 동의는 게임·앱 설정의 [광고 개인정보 설정]에서 언제든 바꿀 수 있습니다. 기기 설정(설정 → 개인정보 보호 → 광고)에서 광고 ID를 재설정하거나 삭제할 수 있습니다. 이 정보는 정보통신망을 통해 앱 실행 중 Google 서버로 전송됩니다. 자세한 내용: <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>, <a href="https://policies.google.com/technologies/partner-sites?hl=ko">Google이 파트너 앱의 정보를 사용하는 방법</a>.</p>
 
-<h2>5. 제3자 제공</h2>
+<h2>5. 경기 기록 보내기 (Seconds Out)</h2>
+<p>AI 상대를 사람처럼 싸우게 다듬고 난이도를 맞추려고, 이용자가 동의한 경우에만 경기가 끝날 때 아래 정보를 받습니다. 처음 경기를 마친 뒤 한 번 묻고, 게임 설정의 [경기 기록 보내기]에서 언제든 켜고 끌 수 있습니다.</p>
+<div class="tbl"><table>
+<tr><th>목적</th><th>항목</th><th>보유 기간</th></tr>
+<tr><td>AI 상대의 움직임·난이도 조정, 게임 균형 분석</td><td>설치할 때 게임이 만든 임의 번호, 경기 숫자(펀치 수·종류, 맞힌 수와 맞은 수, 가드·거리·머리 움직임, 연타 묶음과 피하기 반응, 경기 시간·승패), 경기 종류·끝난 방식·라운드, 게임 버전, 운영체제 이름, 게임 언어, 조작 방식</td><td>받은 날부터 2년 뒤 파기. 설정에서 끄면 그 번호로 받은 기록을 바로 삭제</td></tr>
+</table></div>
+<p>이름, 계정, Steam ID, 기기 식별자, 광고 ID, 위치는 받지 않으며, 서버는 IP 주소를 저장하지 않습니다. 기록 보관은 아래와 같이 위탁하며 국외(미국)로 이전됩니다.</p>
+<div class="tbl"><table>
+<tr><th>수탁자 · 국가</th><th>위탁 업무</th><th>이전 시기·방법</th><th>보유 기간</th></tr>
+<tr><td>Cloudflare, Inc. · 미국 (연락처 privacyquestions@cloudflare.com)</td><td>경기 기록 수신·저장 서버 운영</td><td>경기가 끝날 때 정보통신망으로 전송</td><td>위 보유 기간과 같음</td></tr>
+</table></div>
+<p>이전을 원하지 않으면 [경기 기록 보내기]를 끄면 됩니다. 꺼도 게임의 모든 기능은 그대로 씁니다.</p>
+
+<h2>6. 제3자 제공</h2>
 <p>스튜디오는 이용자의 개인정보를 제3자에게 제공하지 않습니다. 법령에 따라 수사기관 등이 요구하는 경우는 예외입니다.</p>
 
-<h2>6. 파기</h2>
+<h2>7. 파기</h2>
 <p>보유 기간이 끝나거나 처리 목적을 이루면 지체 없이 파기합니다. 전자 파일은 복구할 수 없는 방법으로 지우고, 종이 문서는 분쇄합니다.</p>
 
-<h2>7. 이용자의 권리</h2>
+<h2>8. 이용자의 권리</h2>
 <p>이용자는 언제든 자신의 개인정보 열람, 정정, 삭제, 처리 정지를 요구할 수 있습니다. 아래 연락처로 요청하면 지체 없이 조치합니다. 만 14세 미만 아동의 법정대리인도 같은 권리를 행사할 수 있습니다.</p>
 
-<h2>8. 안전성 확보 조치</h2>
-<p>문의 메일은 2단계 인증을 켠 계정에서만 열람하고, 열람할 수 있는 사람을 대표자로 한정합니다.</p>
+<h2>9. 안전성 확보 조치</h2>
+<p>문의 메일은 2단계 인증을 켠 계정에서만 열람하고, 열람할 수 있는 사람을 대표자로 한정합니다. 경기 기록 서버는 내려받기에 별도 열쇠가 필요하고 전송은 암호화(HTTPS)합니다.</p>
 
-<h2>9. 개인정보 보호책임자</h2>
+<h2>10. 개인정보 보호책임자</h2>
 <p>성명: {SITE['rep']} (대표) · 이메일: <a href="mailto:{SITE['email']}">{SITE['email']}</a></p>
 <p>개인정보 침해 신고·상담: 개인정보침해신고센터(privacy.kisa.or.kr, 국번 없이 118), 개인정보분쟁조정위원회(www.kopico.go.kr, 1833-6972), 대검찰청(www.spo.go.kr, 1301), 경찰청(ecrm.police.go.kr, 182).</p>
 
-<h2>10. 변경</h2>
+<h2>11. 변경</h2>
 <p>이 방침을 바꾸면 시행 7일 전에 이 페이지에 알립니다. 시행일: {SITE['privacy_effective']}</p>
 </article>
 """
@@ -202,14 +216,15 @@ PRIV_EN = f"""
 <p class="lead">This policy explains how {SITE['name_en']} ("we") handles personal information in our games and on this website. Effective {SITE['privacy_effective_en']}.</p>
 
 <h2>1. Summary</h2>
-<p>Our games have no accounts or logins, and we do not collect your name, contact details or other personal information. Settings and progress are stored only on your device (or in your browser for web games) and are never sent to us. There are two exceptions:</p>
+<p>Our games have no accounts or logins, and we do not collect your name, contact details or other personal information. Settings and progress are stored only on your device (or in your browser for web games) and are never sent to us. There are three exceptions:</p>
 <ul><li>Our ad-supported mobile game and app (Easy Matgo, HoneySize) use Google AdMob, which processes your advertising ID and related data (section 4).</li>
-<li>If you email us, we use your email address and message to reply (section 3).</li></ul>
+<li>If you email us, we use your email address and message to reply (section 3).</li>
+<li>If you turn on Share fight records in Seconds Out, we receive your habit numbers from each fight without your name (section 5). It is off until you say yes.</li></ul>
 
 <h2>2. Per game and app</h2>
 <div class="tbl"><table>
 <tr><th>Game / app</th><th>Data we receive</th><th>Stored on your device</th><th>Third-party services</th></tr>
-<tr><td>Seconds Out (PC)</td><td>None</td><td>Settings, career progress, records</td><td>Steam (Valve processes cloud saves and achievements if used)</td></tr>
+<tr><td>Seconds Out (PC)</td><td>Fight habit numbers, only if Share fight records is on (section 5)</td><td>Settings, career progress, records</td><td>Steam (Valve processes cloud saves and achievements if used), Cloudflare (stores fight records, if turned on)</td></tr>
 <tr><td>Ramen's Getting Cold (Android)</td><td>None</td><td>Settings, records, purchase status (full game)</td><td>In-app purchase by the store (ONE store, Google Play)</td></tr>
 <tr><td>Han Kal (Android)</td><td>None</td><td>Settings, records, last-round replay, purchase status (full game)</td><td>In-app purchase by the store (ONE store)</td></tr>
 <tr><td>Easy Matgo (Android)</td><td>None</td><td>Settings, profile (level, records), purchase status (ad removal)</td><td>Google AdMob (ads), Google Play, ONE store</td></tr>
@@ -225,16 +240,23 @@ PRIV_EN = f"""
 <h2>4. Advertising (Easy Matgo, HoneySize)</h2>
 <p>Easy Matgo shows full-screen ads between rounds and HoneySize shows a banner on the result screen and a full-screen ad when you leave a task's result screen; ads are served by Google LLC (AdMob, USA). Google processes your advertising ID and app set ID, device and app information including diagnostics, your IP address and the approximate location inferred from it, and app launch, tap and ad interaction data to serve, measure and analyze ads and prevent fraud, and retains it under its own policy. A consent form appears on first launch; you can change your choice at any time under Settings → Ad privacy settings in the game or app, and you can reset or delete your advertising ID in your device settings. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from partner apps</a>.</p>
 
-<h2>5. Sharing</h2>
+<h2>5. Share fight records (Seconds Out)</h2>
+<p>To make the AI opponents fight more like people and to tune difficulty, we receive the following when a fight ends — only if you agree. The game asks once after your first fight, and you can turn it on or off at any time under Settings → Share fight records.</p>
+<ul><li>What: a random number the game made at install, the fight's numbers (punches thrown and their kinds, landed and taken, guard, distance and head movement, combinations and defensive reactions, fight length and result), the kind of fight, how and in which round it ended, game version, operating system name, game language and control type.</li>
+<li>Not collected: your name, account, Steam ID, device identifiers, advertising ID or location. Our server does not store IP addresses.</li>
+<li>Where: stored on Cloudflare, Inc. servers (USA), which we use to receive and store the records.</li>
+<li>How long: deleted two years after we receive it. Turning the setting off deletes everything sent under that number right away.</li></ul>
+
+<h2>6. Sharing</h2>
 <p>We do not sell or share your personal information with anyone else, except when required by law.</p>
 
-<h2>6. Your rights</h2>
+<h2>7. Your rights</h2>
 <p>You can ask us to access, correct, delete or stop processing your personal information at any time. Parents or guardians of children under 14 may make the same requests.</p>
 
-<h2>7. Contact</h2>
+<h2>8. Contact</h2>
 <p>Privacy officer: {SITE['rep_en']} (Representative) · <a href="mailto:{SITE['email']}">{SITE['email']}</a></p>
 
-<h2>8. Changes</h2>
+<h2>9. Changes</h2>
 <p>We will post any changes on this page at least 7 days before they take effect. Effective {SITE['privacy_effective_en']}.</p>
 </article>
 """
