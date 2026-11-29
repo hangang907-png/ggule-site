@@ -182,7 +182,7 @@ PRIV_KO = f"""
 <tr><th>목적</th><th>항목</th><th>보유 기간</th></tr>
 <tr><td>AI 상대의 움직임·난이도 조정, 게임 균형 분석</td><td>설치할 때 게임이 만든 임의 번호, 경기 숫자(펀치 수·종류, 맞힌 수와 맞은 수, 가드·거리·머리 움직임, 연타 묶음과 피하기 반응, 경기 시간·승패), 경기 종류·끝난 방식·라운드, 게임 버전, 운영체제 이름, 게임 언어, 조작 방식</td><td>받은 날부터 2년 뒤 파기. 설정에서 끄면 그 번호로 받은 기록을 바로 삭제</td></tr>
 </table></div>
-<p>이름, 계정, Steam ID, 기기 식별자, 광고 ID, 위치는 받지 않으며, 서버는 IP 주소를 저장하지 않습니다. 기록 보관은 아래와 같이 위탁하며 국외(미국)로 이전됩니다.</p>
+<p>이름, 계정, Steam ID, 기기 식별자, 광고 ID, 위치는 받지 않습니다. 전송 과정에서 Cloudflare가 IP 주소를 처리하지만(요청 과다 차단), 스튜디오의 서버는 IP 주소를 저장하지 않습니다. 게임을 지우면 그 번호를 알 수 없게 되어 따로 지울 수 없으므로, 그 기록은 보유 기간이 끝날 때 파기합니다. 기록 보관은 아래와 같이 위탁하며 국외(미국)로 이전됩니다.</p>
 <div class="tbl"><table>
 <tr><th>수탁자 · 국가</th><th>위탁 업무</th><th>이전 시기·방법</th><th>보유 기간</th></tr>
 <tr><td>Cloudflare, Inc. · 미국 (연락처 privacyquestions@cloudflare.com)</td><td>경기 기록 수신·저장 서버 운영</td><td>경기가 끝날 때 정보통신망으로 전송</td><td>위 보유 기간과 같음</td></tr>
@@ -243,7 +243,7 @@ PRIV_EN = f"""
 <h2>5. Share fight records (Seconds Out)</h2>
 <p>To make the AI opponents fight more like people and to tune difficulty, we receive the following when a fight ends — only if you agree. The game asks once after your first fight, and you can turn it on or off at any time under Settings → Share fight records.</p>
 <ul><li>What: a random number the game made at install, the fight's numbers (punches thrown and their kinds, landed and taken, guard, distance and head movement, combinations and defensive reactions, fight length and result), the kind of fight, how and in which round it ended, game version, operating system name, game language and control type.</li>
-<li>Not collected: your name, account, Steam ID, device identifiers, advertising ID or location. Our server does not store IP addresses.</li>
+<li>Not collected: your name, account, Steam ID, device identifiers, advertising ID or location. Cloudflare processes your IP address in transit (to block abuse), but our server does not store it. If you uninstall the game, the number is lost and the records can no longer be singled out, so they are deleted when the retention period ends.</li>
 <li>Where: stored on Cloudflare, Inc. servers (USA), which we use to receive and store the records.</li>
 <li>How long: deleted two years after we receive it. Turning the setting off deletes everything sent under that number right away.</li></ul>
 
