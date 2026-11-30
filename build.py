@@ -156,7 +156,7 @@ PRIV_KO = f"""
 <tr><td>한 칼 (Android)</td><td>없음</td><td>설정, 기록, 마지막 판 다시 보기, 구매 여부(본편)</td><td>배포 스토어(원스토어)의 인앱 결제</td></tr>
 <tr><td>Seconds Out (PC)</td><td>[경기 기록 보내기]를 켠 경우에만 경기 조작 습관 숫자(5항)</td><td>설정, 커리어 진행, 기록</td><td>Steam (클라우드 저장·도전 과제를 쓰는 경우 Valve가 처리), Cloudflare (경기 기록 보관, 켠 경우)</td></tr>
 <tr><td>쉬운 맞고 (Android)</td><td>없음</td><td>설정, 프로필(레벨·기록), 구매 여부(광고 제거)</td><td>Google AdMob (광고), 배포 스토어(Google Play, 원스토어)</td></tr>
-<tr><td>꿀사이즈 HoneySize (Android)</td><td>없음</td><td>설정, 최근 작업 목록(결과 파일 위치·적용한 옵션), 저장한 제출 조건, 누적 사용 횟수</td><td>Google AdMob (광고), 배포 스토어(Google Play)</td></tr>
+<tr><td>꿀사이즈 HoneySize (Android·iOS)</td><td>없음</td><td>설정, 최근 작업 목록(결과 파일 위치·적용한 옵션), 저장한 제출 조건, 누적 사용 횟수</td><td>Google AdMob (광고), 배포 스토어(Google Play, App Store, 원스토어)</td></tr>
 </table></div>
 <p>꿀사이즈는 이용자가 고른 사진·파일을 기기 안에서만 변환하며, 사진과 그 안의 위치정보(EXIF)를 스튜디오나 다른 서버로 보내지 않습니다. 사진은 이용자가 직접 고른 것만 읽습니다.</p>
 <p>게임을 지우거나 브라우저 데이터를 지우면 기기에 저장된 정보도 함께 지워집니다. 스토어에서 구매·결제할 때의 정보는 각 스토어(Valve, itch.io, Google, 원스토어)가 자신의 방침에 따라 처리하며 스튜디오는 이용자의 결제 정보를 받지 않습니다.</p>
@@ -174,7 +174,7 @@ PRIV_KO = f"""
 <tr><th>수탁자</th><th>위탁 업무</th><th>처리 항목</th><th>보유 기간</th></tr>
 <tr><td>Google LLC (AdMob) · 미국</td><td>광고 게재·측정·분석, 부정 클릭 방지</td><td>광고 ID·앱 세트 ID, 기기·앱 정보와 진단 정보, IP 주소와 IP로 짐작한 대략적 위치, 앱 실행·탭·광고 노출·클릭 정보</td><td>Google 개인정보처리방침에 따름</td></tr>
 </table></div>
-<p>처음 실행할 때 광고 개인정보 동의 창이 나오며, 맞춤형 광고 동의는 게임·앱 설정의 [광고 개인정보 설정]에서 언제든 바꿀 수 있습니다. 기기 설정(설정 → 개인정보 보호 → 광고)에서 광고 ID를 재설정하거나 삭제할 수 있습니다. 이 정보는 정보통신망을 통해 앱 실행 중 Google 서버로 전송됩니다. 자세한 내용: <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>, <a href="https://policies.google.com/technologies/partner-sites?hl=ko">Google이 파트너 앱의 정보를 사용하는 방법</a>.</p>
+<p>처음 실행할 때 광고 개인정보 동의 창이 나오며, 맞춤형 광고 동의는 게임·앱 설정의 [광고 개인정보 설정]에서 언제든 바꿀 수 있습니다. 안드로이드는 기기 설정(설정 → 개인정보 보호 → 광고)에서 광고 ID를 재설정하거나 삭제할 수 있습니다. iOS(꿀사이즈)는 처음 실행할 때 앱 추적 허용 여부를 묻고(App Tracking Transparency), 허용한 경우에만 광고 식별자(IDFA)가 Google에 전달됩니다. 허용하지 않아도 앱은 똑같이 쓸 수 있으며, 설정 → 개인정보 보호 및 보안 → 추적에서 언제든 바꿀 수 있습니다. 이 정보는 정보통신망을 통해 앱 실행 중 Google 서버로 전송됩니다. 자세한 내용: <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>, <a href="https://policies.google.com/technologies/partner-sites?hl=ko">Google이 파트너 앱의 정보를 사용하는 방법</a>.</p>
 
 <h2>5. 경기 기록 보내기 (Seconds Out)</h2>
 <p>AI 상대를 사람처럼 싸우게 다듬고 난이도를 맞추려고, 이용자가 동의한 경우에만 경기가 끝날 때 아래 정보를 받습니다. 처음 경기를 마친 뒤 한 번 묻고, 게임 설정의 [경기 기록 보내기]에서 언제든 켜고 끌 수 있습니다.</p>
@@ -228,7 +228,7 @@ PRIV_EN = f"""
 <tr><td>Ramen's Getting Cold (Android)</td><td>None</td><td>Settings, records, purchase status (full game)</td><td>In-app purchase by the store (ONE store, Google Play)</td></tr>
 <tr><td>Han Kal (Android)</td><td>None</td><td>Settings, records, last-round replay, purchase status (full game)</td><td>In-app purchase by the store (ONE store)</td></tr>
 <tr><td>Easy Matgo (Android)</td><td>None</td><td>Settings, profile (level, records), purchase status (ad removal)</td><td>Google AdMob (ads), Google Play, ONE store</td></tr>
-<tr><td>HoneySize (Android)</td><td>None</td><td>Settings, recent jobs (result file location, options used), saved submission presets, usage count</td><td>Google AdMob (ads), Google Play</td></tr>
+<tr><td>HoneySize (Android, iOS)</td><td>None</td><td>Settings, recent jobs (result file location, options used), saved submission presets, usage count</td><td>Google AdMob (ads), Google Play, App Store, ONE store</td></tr>
 </table></div>
 <p>HoneySize converts the photos and files you pick entirely on your device. Your photos and their location data (EXIF) are never sent to us or any other server. It only reads the photos you choose.</p>
 <p>Uninstalling a game or clearing browser data deletes this local data. Purchases are handled by each store (Valve, itch.io, Google, ONE store) under their own policies; we never receive your payment details.</p>
@@ -238,7 +238,7 @@ PRIV_EN = f"""
 <p>When you contact us we process your email address, name (if given), message and attachments to answer you and to handle refunds or disputes. We delete them one year after the conversation ends, except records of consumer complaints and disputes, which Korean law requires us to keep for three years.</p>
 
 <h2>4. Advertising (Easy Matgo, HoneySize)</h2>
-<p>Easy Matgo shows full-screen ads between rounds and HoneySize shows a banner on the result screen and a full-screen ad when you leave a task's result screen; ads are served by Google LLC (AdMob, USA). Google processes your advertising ID and app set ID, device and app information including diagnostics, your IP address and the approximate location inferred from it, and app launch, tap and ad interaction data to serve, measure and analyze ads and prevent fraud, and retains it under its own policy. A consent form appears on first launch; you can change your choice at any time under Settings → Ad privacy settings in the game or app, and you can reset or delete your advertising ID in your device settings. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from partner apps</a>.</p>
+<p>Easy Matgo shows full-screen ads between rounds and HoneySize shows a banner on the result screen and a full-screen ad when you leave a task's result screen; ads are served by Google LLC (AdMob, USA). Google processes your advertising ID and app set ID, device and app information including diagnostics, your IP address and the approximate location inferred from it, and app launch, tap and ad interaction data to serve, measure and analyze ads and prevent fraud, and retains it under its own policy. A consent form appears on first launch; you can change your choice at any time under Settings → Ad privacy settings in the game or app, and on Android you can reset or delete your advertising ID in your device settings. On iOS, HoneySize asks on first launch whether it may track (App Tracking Transparency); your advertising identifier (IDFA) is passed to Google only if you allow it. The app works the same either way, and you can change this at any time under Settings → Privacy &amp; Security → Tracking. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from partner apps</a>.</p>
 
 <h2>5. Share fight records (Seconds Out)</h2>
 <p>To make the AI opponents fight more like people and to tune difficulty, we receive the following when a fight ends — only if you agree. The game asks once after your first fight, and you can turn it on or off at any time under Settings → Share fight records.</p>
@@ -268,6 +268,35 @@ NOT_FOUND = """<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="
 <p>페이지를 찾을 수 없습니다. <a href="/">처음으로</a> · Page not found. <a href="/en/">Home</a></p></html>"""
 
 
+SUPPORT_KO = f"""<div class="wrap doc">
+<h1>고객 지원</h1>
+<p class="lead">{SITE['name_ko']}의 게임·앱 이용 문의, 버그 신고, 환불·구매 문의는 아래 메일로 보내 주세요. 영업일 기준 2일 안에 답장드립니다.</p>
+<div class="contact">메일: <a href="mailto:{SITE['email']}">{SITE['email']}</a></div>
+<h2>꿀사이즈 (HoneySize)</h2>
+<ul>
+<li>사진은 기기 안에서만 변환되고 서버로 보내지 않습니다. 인터넷은 광고에만 씁니다.</li>
+<li>저장한 사진은 사진 보관함(안드로이드는 갤러리 › HoneySize 앨범)에서 찾을 수 있고, 앱의 [최근 작업]에서도 다시 열 수 있습니다.</li>
+<li>광고 개인정보 설정은 앱의 [설정 → 광고 개인정보 설정]에서, iOS 추적 허용은 기기의 설정 → 개인정보 보호 및 보안 → 추적에서 바꿀 수 있습니다.</li>
+<li>문의할 때 기기 이름, 운영체제 버전, 앱을 받은 스토어를 함께 적어 주시면 빨리 도와드릴 수 있습니다.</li>
+</ul>
+<p><a href="../privacy/">개인정보처리방침</a></p>
+</div>"""
+
+SUPPORT_EN = f"""<div class="wrap doc">
+<h1>Support</h1>
+<p class="lead">For help with our games and apps, bug reports, or purchase and refund questions, email us. We reply within two business days.</p>
+<div class="contact">Email: <a href="mailto:{SITE['email']}">{SITE['email']}</a></div>
+<h2>HoneySize</h2>
+<ul>
+<li>Your photos are converted on your device and never sent to a server. The internet is used only for ads.</li>
+<li>Saved photos are in your photo library (on Android: Gallery › HoneySize album), and you can reopen them from Recent in the app.</li>
+<li>Change ad privacy choices under Settings → Ad privacy settings in the app; on iOS, change tracking permission under Settings → Privacy &amp; Security → Tracking.</li>
+<li>When you write to us, please include your device model, OS version and the store you got the app from.</li>
+</ul>
+<p><a href="../privacy/">Privacy Policy</a></p>
+</div>"""
+
+
 def main():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -287,12 +316,14 @@ def main():
     w("en/index.html", page("en", f"{SITE['name_en']} — indie game studio", "A one-person game studio in Korea. Seconds Out, Ramen's Getting Cold.", HOME_EN, 1))
     w("privacy/index.html", page("ko", f"개인정보처리방침 — {SITE['name_ko']}", "꿀 스튜디오 게임의 개인정보처리방침", PRIV_KO, 1))
     w("en/privacy/index.html", page("en", f"Privacy Policy — {SITE['name_en']}", "Privacy policy for STUDIO GGULE games", PRIV_EN, 2))
+    w("support/index.html", page("ko", f"고객 지원 — {SITE['name_ko']}", "꿀 스튜디오 게임·앱 고객 지원", SUPPORT_KO, 1))
+    w("en/support/index.html", page("en", f"Support — {SITE['name_en']}", "Support for STUDIO GGULE games and apps", SUPPORT_EN, 2))
     w("404.html", NOT_FOUND)
     w("favicon.svg", FAVICON)
     w("CNAME", SITE["domain"])
     w(".nojekyll", "")
     w("robots.txt", f"User-agent: *\nAllow: /\nSitemap: https://{SITE['domain']}/sitemap.xml\n")
-    urls = ["", "en/", "privacy/", "en/privacy/"]
+    urls = ["", "en/", "privacy/", "en/privacy/", "support/", "en/support/"]
     w("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
       + "".join(f"<url><loc>https://{SITE['domain']}/{u}</loc></url>\n" for u in urls) + "</urlset>\n")
     print("built", sorted(str(p.relative_to(OUT)) for p in OUT.rglob("*") if p.is_file()))
