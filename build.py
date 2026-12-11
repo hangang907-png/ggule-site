@@ -15,8 +15,8 @@ SITE = {
     "rep_en": "Gyuhan Lee",
     "biz_no": "270-24-02767",
     "mail_order_no": "",  # 통신판매업 신고번호는 영업 연락 때문에 사이트에 안 싣는다(10-21 사장님 결정, 주소도)
-    "privacy_effective": "2026년 12월 9일",
-    "privacy_effective_en": "December 9, 2026",
+    "privacy_effective": "2026년 12월 18일",
+    "privacy_effective_en": "December 18, 2026",
 }
 
 CSS = """
@@ -142,6 +142,7 @@ PRIV_KO = f"""
 <article class="doc">
 <h1>개인정보처리방침</h1>
 <p class="lead">{SITE['name_ko']}(이하 "스튜디오")는 「개인정보 보호법」 제30조에 따라 이용자의 개인정보를 보호하고 관련 고충을 신속하게 처리하기 위해 다음과 같이 개인정보처리방침을 공개합니다. 시행일: {SITE['privacy_effective']}</p>
+<p>변경 안내(2026년 12월 11일 알림, 12월 18일 시행): Seconds Out 경기 기록 보내기(5항)로 받는 항목에 상황 경기의 목표와 달성 여부, 광고를 보고 시작한 경기인지, 내려받은 스토어를 더하고, 안드로이드 배포 스토어에 원스토어를 적었습니다. 이전 방침은 2026년 12월 9일 시행본입니다.</p>
 
 <h2>1. 요약</h2>
 <p>스튜디오는 게임 안에서 회원가입·로그인을 받지 않으며 이름, 연락처 같은 개인정보를 직접 수집하지 않습니다. 게임 설정과 진행 기록은 이용자의 기기(웹 게임은 브라우저 저장소)에만 저장되고 스튜디오로 전송되지 않습니다. 예외는 아래 세 가지입니다.</p>
@@ -155,7 +156,7 @@ PRIV_KO = f"""
 <tr><td>라면 식는다 (Android)</td><td>없음</td><td>설정, 기록, 구매 여부(본편)</td><td>배포 스토어(원스토어, Google Play)의 인앱 결제</td></tr>
 <tr><td>한 칼 (Android)</td><td>없음</td><td>설정, 기록, 마지막 판 다시 보기, 구매 여부(본편)</td><td>배포 스토어(원스토어)의 인앱 결제</td></tr>
 <tr><td>Seconds Out (PC)</td><td>[경기 기록 보내기]를 켠 경우에만 경기 조작 습관 숫자(5항)</td><td>설정, 커리어 진행, 기록</td><td>Steam (클라우드 저장·도전 과제를 쓰는 경우 Valve가 처리), Cloudflare (경기 기록 보관, 켠 경우)</td></tr>
-<tr><td>Seconds Out (Android)</td><td>[경기 기록 보내기]를 켠 경우에만 경기 조작 습관 숫자(5항)</td><td>설정, 커리어 진행, 기록</td><td>Google AdMob (보상형 광고), 배포 스토어(Google Play), Cloudflare (경기 기록 보관, 켠 경우)</td></tr>
+<tr><td>Seconds Out (Android)</td><td>[경기 기록 보내기]를 켠 경우에만 경기 조작 습관 숫자(5항)</td><td>설정, 커리어 진행, 기록</td><td>Google AdMob (보상형 광고), 배포 스토어(Google Play·원스토어), Cloudflare (경기 기록 보관, 켠 경우)</td></tr>
 <tr><td>쉬운 맞고 (Android)</td><td>없음</td><td>설정, 프로필(레벨·기록), 구매 여부(광고 제거)</td><td>Google AdMob (광고), 배포 스토어(Google Play, 원스토어)</td></tr>
 <tr><td>꿀사이즈 HoneySize (Android·iOS)</td><td>없음</td><td>설정, 최근 작업 목록(결과 파일 위치·적용한 옵션), 저장한 제출 조건, 누적 사용 횟수</td><td>Google AdMob (광고), 배포 스토어(Google Play, App Store, 원스토어)</td></tr>
 </table></div>
@@ -181,7 +182,7 @@ PRIV_KO = f"""
 <p>AI 상대를 사람처럼 싸우게 다듬고 난이도를 맞추려고, 이용자가 동의한 경우에만 경기가 끝날 때 아래 정보를 받습니다. 처음 경기를 마친 뒤 한 번 묻고, 게임 설정의 [경기 기록 보내기]에서 언제든 켜고 끌 수 있습니다.</p>
 <div class="tbl"><table>
 <tr><th>목적</th><th>항목</th><th>보유 기간</th></tr>
-<tr><td>AI 상대의 움직임·난이도 조정, 게임 균형 분석</td><td>설치할 때 게임이 만든 임의 번호, 경기 숫자(펀치 수·종류, 맞힌 수와 맞은 수, 가드·거리·머리 움직임, 연타 묶음과 피하기 반응, 경기 시간·승패), 경기 종류·끝난 방식·라운드, 게임 버전, 운영체제 이름, 게임 언어, 조작 방식</td><td>받은 날부터 2년 뒤 파기. 설정에서 끄면 그 번호로 받은 기록을 바로 삭제</td></tr>
+<tr><td>AI 상대의 움직임·난이도 조정, 게임 균형 분석</td><td>설치할 때 게임이 만든 임의 번호, 경기 숫자(펀치 수·종류, 맞힌 수와 맞은 수, 가드·거리·머리 움직임, 연타 묶음과 피하기 반응, 경기 시간·승패), 경기 종류·끝난 방식·라운드, 상황 경기의 목표와 달성 여부, 광고를 보고 시작한 경기인지, 게임 버전, 내려받은 스토어, 운영체제 이름, 게임 언어, 조작 방식</td><td>받은 날부터 2년 뒤 파기. 설정에서 끄면 그 번호로 받은 기록을 바로 삭제</td></tr>
 </table></div>
 <p>이름, 계정, Steam ID, 기기 식별자, 광고 ID, 위치는 받지 않습니다. 전송 과정에서 Cloudflare가 IP 주소를 처리하지만(요청 과다 차단), 스튜디오의 서버는 IP 주소를 저장하지 않습니다. 게임을 지우면 그 번호를 알 수 없게 되어 따로 지울 수 없으므로, 그 기록은 보유 기간이 끝날 때 파기합니다. 기록 보관은 아래와 같이 위탁하며 국외(미국)로 이전됩니다.</p>
 <div class="tbl"><table>
@@ -215,6 +216,7 @@ PRIV_EN = f"""
 <article class="doc">
 <h1>Privacy Policy</h1>
 <p class="lead">This policy explains how {SITE['name_en']} ("we") handles personal information in our games and on this website. Effective {SITE['privacy_effective_en']}.</p>
+<p>Change notice (posted December 11, 2026, effective December 18, 2026): Share fight records in Seconds Out (section 5) now also covers a situation fight's goal and whether it was met, whether an ad opened the fight, and the store the game came from; ONE store is listed as a store for the Android version. The previous policy took effect on December 9, 2026.</p>
 
 <h2>1. Summary</h2>
 <p>Our games have no accounts or logins, and we do not collect your name, contact details or other personal information. Settings and progress are stored only on your device (or in your browser for web games) and are never sent to us. There are three exceptions:</p>
@@ -228,7 +230,7 @@ PRIV_EN = f"""
 <tr><td>Seconds Out (PC)</td><td>Fight habit numbers, only if Share fight records is on (section 5)</td><td>Settings, career progress, records</td><td>Steam (Valve processes cloud saves and achievements if used), Cloudflare (stores fight records, if turned on)</td></tr>
 <tr><td>Ramen's Getting Cold (Android)</td><td>None</td><td>Settings, records, purchase status (full game)</td><td>In-app purchase by the store (ONE store, Google Play)</td></tr>
 <tr><td>Han Kal (Android)</td><td>None</td><td>Settings, records, last-round replay, purchase status (full game)</td><td>In-app purchase by the store (ONE store)</td></tr>
-<tr><td>Seconds Out (Android)</td><td>Fight habit numbers, only if Share fight records is on (section 5)</td><td>Settings, career progress, records</td><td>Google AdMob (rewarded ads), Google Play, Cloudflare (stores fight records, if turned on)</td></tr>
+<tr><td>Seconds Out (Android)</td><td>Fight habit numbers, only if Share fight records is on (section 5)</td><td>Settings, career progress, records</td><td>Google AdMob (rewarded ads), Google Play, ONE store, Cloudflare (stores fight records, if turned on)</td></tr>
 <tr><td>Easy Matgo (Android)</td><td>None</td><td>Settings, profile (level, records), purchase status (ad removal)</td><td>Google AdMob (ads), Google Play, ONE store</td></tr>
 <tr><td>HoneySize (Android, iOS)</td><td>None</td><td>Settings, recent jobs (result file location, options used), saved submission presets, usage count</td><td>Google AdMob (ads), Google Play, App Store, ONE store</td></tr>
 </table></div>
@@ -244,7 +246,7 @@ PRIV_EN = f"""
 
 <h2>5. Share fight records (Seconds Out)</h2>
 <p>To make the AI opponents fight more like people and to tune difficulty, we receive the following when a fight ends — only if you agree. The game asks once after your first fight, and you can turn it on or off at any time under Settings → Share fight records.</p>
-<ul><li>What: a random number the game made at install, the fight's numbers (punches thrown and their kinds, landed and taken, guard, distance and head movement, combinations and defensive reactions, fight length and result), the kind of fight, how and in which round it ended, game version, operating system name, game language and control type.</li>
+<ul><li>What: a random number the game made at install, the fight's numbers (punches thrown and their kinds, landed and taken, guard, distance and head movement, combinations and defensive reactions, fight length and result), the kind of fight, how and in which round it ended, a situation fight's goal and whether it was met, whether an ad opened the fight, game version, the store the game came from, operating system name, game language and control type.</li>
 <li>Not collected: your name, account, Steam ID, device identifiers, advertising ID or location. Cloudflare processes your IP address in transit (to block abuse), but our server does not store it. If you uninstall the game, the number is lost and the records can no longer be singled out, so they are deleted when the retention period ends.</li>
 <li>Where: stored on Cloudflare, Inc. servers (USA), which we use to receive and store the records.</li>
 <li>How long: deleted two years after we receive it. Turning the setting off deletes everything sent under that number right away.</li></ul>
